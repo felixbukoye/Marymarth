@@ -6,19 +6,19 @@ const viewAll = "View All Projects";
 
 const cards = [
   {
-    name: "Lekki Residence",
-    meta: "Residential, Lagos",
-    description: "A Lagos family home layered with burnt velvet, bronze and warm evening light.",
+    name: "Maitama Residence",
+    meta: "Residential, Abuja",
+    description: "An Abuja family home layered with burnt velvet, bronze and warm evening light.",
   },
   {
-    name: "Olosa Street Kitchen",
-    meta: "Hospitality, Lagos",
-    description: "A Victoria Island restaurant shaped around travertine, oak and morning sun.",
+    name: "Wuse Street Kitchen",
+    meta: "Hospitality, Abuja",
+    description: "A Wuse restaurant shaped around travertine, oak and morning sun.",
   },
   {
-    name: "Adeola Odeku Studio",
-    meta: "Commercial, Lagos",
-    description: "A Victoria Island workspace planned for focus, hospitality and new ideas.",
+    name: "Central Business District Studio",
+    meta: "Commercial, Abuja",
+    description: "An Abuja workspace planned for focus, hospitality and new ideas.",
   },
 ];
 

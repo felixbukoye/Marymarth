@@ -357,7 +357,9 @@ export function SiteFooter({ initialYear }: { initialYear: number }) {
               <address className="footer-contact__address">
                 {site.address.line1}
                 <br />
-                {site.city}, {site.country} <span aria-hidden="true">|</span>{" "}
+                {site.address.line2}
+                <br />
+                {site.address.line3} <span aria-hidden="true">|</span>{" "}
                 <a href={site.phoneHref} className="footer-contact__link">
                   {site.phone}
                 </a>
@@ -453,7 +455,9 @@ export function SiteFooter({ initialYear }: { initialYear: number }) {
                 <address className="footer-contact__address">
                   {site.address.line1}
                   <br />
-                  {site.city}, {site.country} <span aria-hidden="true">|</span>{" "}
+                  {site.address.line2}
+                  <br />
+                  {site.address.line3} <span aria-hidden="true">|</span>{" "}
                   <a href={site.phoneHref} className="footer-contact__link">
                     {site.phone}
                   </a>

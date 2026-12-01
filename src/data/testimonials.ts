@@ -36,7 +36,7 @@ export const testimonials: Testimonial[] = [
     quote:
       "From the first mood board to the final reveal, every decision felt intentional. Our apartment has never felt this calm.",
     name: "Chiamaka Oluwatobi Eze",
-    role: "Chief Operating Officer, Eko Atlantic Developments",
+    role: "Chief Operating Officer, Abuja Developments",
     photo: images.approachCurvedSofa,
     avatar: images.avatarNgozi,
   },

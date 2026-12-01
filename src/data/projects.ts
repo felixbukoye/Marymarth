@@ -21,10 +21,10 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "lekki-residence",
-    name: "Lekki Residence",
+    slug: "maitama-residence",
+    name: "Maitama Residence",
     type: "Homes",
-    location: "Lekki Phase 1, Lagos",
+    location: "Maitama, Abuja",
     year: "2024",
     summary: "Burnt velvet, bronze and low evening light.",
     description:
@@ -32,10 +32,10 @@ export const projects: Project[] = [
     image: images.heroLounge,
   },
   {
-    slug: "ikoyi-courtyard-house",
-    name: "Ikoyi Courtyard House",
+    slug: "asokoro-courtyard-house",
+    name: "Asokoro Courtyard House",
     type: "Homes",
-    location: "Ikoyi, Lagos",
+    location: "Asokoro, Abuja",
     year: "2023",
     summary: "Mustard velvet, espresso and slow evenings.",
     description:
@@ -43,10 +43,10 @@ export const projects: Project[] = [
     image: images.projectIvoryLiving,
   },
   {
-    slug: "bourdillon-penthouse",
-    name: "Bourdillon Penthouse",
+    slug: "wuse-penthouse",
+    name: "Wuse II Penthouse",
     type: "Apartments",
-    location: "Bourdillon Road, Ikoyi, Lagos",
+    location: "Wuse II, Abuja",
     year: "2025",
     summary: "An evening penthouse in obsidian and brass.",
     description:
@@ -54,10 +54,10 @@ export const projects: Project[] = [
     image: images.projectLounge,
   },
   {
-    slug: "eko-atlantic-apartment",
-    name: "Eko Atlantic Apartment",
+    slug: "jabi-apartment",
+    name: "Jabi Lakeside Apartment",
     type: "Apartments",
-    location: "Eko Atlantic, Lagos",
+    location: "Jabi, Abuja",
     year: "2024",
     summary: "Sculptural white and marigold.",
     description:
@@ -65,21 +65,21 @@ export const projects: Project[] = [
     image: images.projectBedroom,
   },
   {
-    slug: "adeola-odeku-studio",
-    name: "Adeola Odeku Studio",
+    slug: "central-business-district-studio",
+    name: "Central Business District Studio",
     type: "Offices",
-    location: "Victoria Island, Lagos",
+    location: "Central Business District, Abuja",
     year: "2023",
     summary: "A workplace with a strong point of view.",
     description:
-      "A workspace for a Lagos design agency, planned around focus and hospitality — oxblood walls, a chrome arc lamp and a room that doubles as a gallery for new ideas.",
+      "A workspace for an Abuja design agency, planned around focus and hospitality — oxblood walls, a chrome arc lamp and a room that doubles as a gallery for new ideas.",
     image: images.projectStudio,
   },
   {
-    slug: "olosa-street-kitchen",
-    name: "Olosa Street Kitchen",
+    slug: "wuse-street-kitchen",
+    name: "Wuse Street Kitchen",
     type: "Restaurants and Cafés",
-    location: "Victoria Island, Lagos",
+    location: "Central Business District, Abuja",
     year: "2025",
     summary: "Travertine, oak and morning sun.",
     description:
@@ -87,21 +87,21 @@ export const projects: Project[] = [
     image: images.projectKitchen,
   },
   {
-    slug: "the-ikoyi-house",
-    name: "The Ikoyi House",
+    slug: "asokoro-house",
+    name: "The Asokoro House",
     type: "Hotels",
-    location: "Ikoyi, Lagos",
+    location: "Asokoro, Abuja",
     year: "2024",
     summary: "Twelve suites in amber and brass.",
     description:
-      "A boutique stay of twelve suites: amber velvet seating, a cluster of perforated brass pendants and layered warm light, designed to feel like the guest is staying in a well-kept Lagos home.",
+      "A boutique stay of twelve suites: amber velvet seating, a cluster of perforated brass pendants and layered warm light, designed to feel like the guest is staying in a well-kept Abuja home.",
     image: images.projectBathroom,
   },
   {
-    slug: "admiralty-way-store",
-    name: "Admiralty Way Store",
+    slug: "gwarinpa-way-store",
+    name: "Gwarinpa Way Store",
     type: "Retail",
-    location: "Lekki Phase 1, Lagos",
+    location: "Maitama, Abuja",
     year: "2022",
     summary: "A showroom in deep colour that lets the product speak.",
     description:

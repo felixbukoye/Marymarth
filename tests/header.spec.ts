@@ -45,6 +45,7 @@ test.describe("server rendering and hydration", () => {
 
     await page.goto("/");
     await waitForHeader(page);
+    await expect(page.locator(".site-header").getByRole("link", { name: /hello@/ })).toHaveCount(0);
     const structures = await page.evaluate((serverHtml) => {
       const server = new DOMParser().parseFromString(serverHtml, "text/html");
       const shape = (element: Element): string =>
@@ -108,7 +109,7 @@ test.describe("server rendering and hydration", () => {
       }
     });
 
-    for (const route of ["/", "/services", "/projects/mount-royal-residence"]) {
+    for (const route of ["/", "/services", "/projects/maitama-residence"]) {
       await page.goto(route);
       await waitForHeader(page);
       await expect(page.locator("body")).toHaveAttribute("data-gr-ext-installed", "");

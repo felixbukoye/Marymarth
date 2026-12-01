@@ -19,19 +19,19 @@ const ALL_PROJECTS_HREF = "/projects";
  */
 const featuredStories = [
   {
-    slug: "lekki-residence",
+    slug: "maitama-residence",
     category: "Residential",
-    description: "A Lagos family home layered with burnt velvet, bronze and warm evening light.",
+    description: "An Abuja family home layered with burnt velvet, bronze and warm evening light.",
   },
   {
-    slug: "olosa-street-kitchen",
+    slug: "wuse-street-kitchen",
     category: "Hospitality",
-    description: "A Victoria Island restaurant shaped around travertine, oak and morning sun.",
+    description: "A Wuse restaurant shaped around travertine, oak and morning sun.",
   },
   {
-    slug: "adeola-odeku-studio",
+    slug: "central-business-district-studio",
     category: "Commercial",
-    description: "A Victoria Island workspace planned for focus, hospitality and new ideas.",
+    description: "An Abuja workspace planned for focus, hospitality and new ideas.",
   },
 ];
 
