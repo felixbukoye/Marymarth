@@ -154,6 +154,16 @@ test.describe("without JavaScript", () => {
 test.describe("mobile hero", () => {
   test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: "reduce" });
 
+  test("uses a cream circle with black text, sits lower, and keeps the project title inline", async ({ page }) => {
+    await page.goto("/");
+    await waitForIntro(page);
+    const badge = page.locator("[data-hero-badge]");
+    await expect(badge).toHaveCSS("background-color", "rgb(255, 241, 223)");
+    await expect(page.locator("[data-hero-badge-text] text")).toHaveCSS("fill", "rgb(23, 21, 19)");
+    await expect(page.locator(".home-hero__badge-position")).toHaveCSS("top", "-28px");
+    await expect(page.locator(".home-hero__info-cell").first().locator("dd")).toHaveCSS("white-space", "nowrap");
+  });
+
   test("stacks the hero and exposes all project details in a keyboard-scrollable bar", async ({ page }) => {
     await page.goto("/");
     await waitForIntro(page);

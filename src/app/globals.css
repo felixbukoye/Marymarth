@@ -1585,6 +1585,26 @@ html.intro-active body {
   }
 }
 
+@media (max-width: 767px) {
+  .home-hero__badge-position {
+    top: -28px;
+  }
+
+  .home-hero__badge {
+    background: var(--color-cream);
+    color: var(--color-ink);
+  }
+
+  .home-hero__badge:hover,
+  .home-hero__badge:focus-visible {
+    background: var(--color-cream-deep);
+  }
+
+  .home-hero__badge-text text {
+    fill: var(--color-ink);
+  }
+}
+
 .home-hero__info {
   display: block;
   overflow-x: auto;
@@ -1699,9 +1719,13 @@ html.intro-active body {
   .home-hero__info-content {
     width: max-content;
     max-width: none;
-    grid-template-columns: repeat(3, 188px);
+    grid-template-columns: max-content 188px 188px;
     padding-right: 24px;
     padding-left: 24px;
+  }
+
+  .home-hero__info-cell:first-child dd {
+    white-space: nowrap;
   }
 
   .home-hero__info-cell:not(:first-child) {
