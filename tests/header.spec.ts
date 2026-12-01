@@ -68,6 +68,9 @@ test.describe("server rendering and hydration", () => {
   test("the desktop mega menu uses the same espresso surface as the mobile menu", async ({ page }) => {
     await page.goto("/");
     await waitForHeader(page);
+    const headerCta = page.locator(".site-header__cta");
+    await expect(headerCta).toHaveCSS("background-image", /linear-gradient/);
+    await expect(headerCta).toHaveCSS("color", "rgb(0, 0, 0)");
     const panel = page.locator("#mega-menu-services");
     await page.getByRole("button", { name: "Services", exact: true }).click();
     await expect(panel).toBeVisible();

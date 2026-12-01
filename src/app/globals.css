@@ -643,6 +643,49 @@ html.intro-active body {
 
 .site-header__cta {
   white-space: nowrap;
+  color: #000;
+  background-color: var(--color-gold);
+  background-image: linear-gradient(
+    115deg,
+    #a97935 0%,
+    #d5ad65 19%,
+    #f3df9f 35%,
+    #c5964e 53%,
+    #ead18d 72%,
+    #aa7937 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -1px 0 rgba(97, 63, 16, 0.2),
+    0 3px 10px rgba(79, 52, 18, 0.18);
+}
+
+.site-header__cta .btn__label {
+  z-index: 2;
+  color: #000;
+}
+
+.site-header__cta .btn__fill {
+  background: linear-gradient(115deg, #c59245 0%, #f3df9f 38%, #d1a254 68%, #f0dc9d 100%);
+}
+
+.site-header__cta::before {
+  position: absolute;
+  z-index: 1;
+  top: -60%;
+  bottom: -60%;
+  left: -55%;
+  width: 38%;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  transform: translateX(-250%) skewX(-20deg);
+  transition: transform 850ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.site-header__cta:hover::before,
+.site-header__cta:focus-visible::before {
+  transform: translateX(650%) skewX(-20deg);
 }
 
 /* Panel focus rings sit on espresso, so use the gold accent. */
@@ -685,16 +728,6 @@ html.intro-active body {
   background-color: var(--color-espresso);
   border-bottom-color: var(--color-hairline-dark);
   color: var(--color-cream);
-}
-
-/* Keep the CTA legible on the dark bar, mirroring the mobile menu's gold CTA. */
-.site-header[data-desktop-open="true"] .btn--dark {
-  background-color: var(--color-gold);
-  color: var(--color-ink);
-}
-
-.site-header[data-desktop-open="true"] .btn--dark .btn__fill {
-  background-color: var(--color-gold-hover);
 }
 
 .mega-panel__inner {
