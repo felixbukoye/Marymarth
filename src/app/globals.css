@@ -14,6 +14,8 @@
     --color-ink: #171513;
     --color-gold: #b58a4f;
     --color-gold-hover: #c99a5b;
+    --color-button-gold: #c99a5b;
+    --color-button-gold-hover: #d6ad70;
     --color-gold-text: #806039;
     /* Deep gold for type on cream, where the brighter gold lacks contrast. */
     --color-gold-deep: #86622b;
@@ -217,10 +219,11 @@
 
   .btn--gold {
     @apply bg-gold text-ink;
+    background-color: var(--color-button-gold);
   }
 
   .btn--gold .btn__fill {
-    @apply bg-gold-hover;
+    background-color: var(--color-button-gold-hover);
   }
 
   .btn--dark {
@@ -264,6 +267,7 @@
   /* 44px gold circle arrow, arrow turns 45° on hover. */
   .circle-arrow {
     @apply inline-flex h-11 w-11 items-center justify-center rounded-full bg-gold text-ink;
+    background-color: var(--color-button-gold);
     transition: background-color 400ms cubic-bezier(0.65, 0, 0.35, 1);
   }
 
@@ -274,7 +278,7 @@
 
   .circle-arrow:hover,
   .circle-arrow:focus-visible {
-    @apply bg-gold-hover;
+    background-color: var(--color-button-gold-hover);
   }
 
   .circle-arrow:hover svg,
@@ -643,49 +647,25 @@ html.intro-active body {
 
 .site-header__cta {
   white-space: nowrap;
-  color: #000;
-  background-color: var(--color-gold);
-  background-image: linear-gradient(
-    115deg,
-    #a97935 0%,
-    #d5ad65 19%,
-    #f3df9f 35%,
-    #c5964e 53%,
-    #ead18d 72%,
-    #aa7937 100%
-  );
+  color: #fff;
+  background-color: #000;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.55),
-    inset 0 -1px 0 rgba(97, 63, 16, 0.2),
-    0 3px 10px rgba(79, 52, 18, 0.18);
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 3px 10px rgba(23, 21, 19, 0.2);
 }
 
 .site-header__cta .btn__label {
-  z-index: 2;
-  color: #000;
+  color: #fff;
+  transition: color 400ms cubic-bezier(0.65, 0, 0.35, 1);
 }
 
 .site-header__cta .btn__fill {
-  background: linear-gradient(115deg, #c59245 0%, #f3df9f 38%, #d1a254 68%, #f0dc9d 100%);
+  background-color: var(--color-button-gold);
 }
 
-.site-header__cta::before {
-  position: absolute;
-  z-index: 1;
-  top: -60%;
-  bottom: -60%;
-  left: -55%;
-  width: 38%;
-  content: "";
-  pointer-events: none;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
-  transform: translateX(-250%) skewX(-20deg);
-  transition: transform 850ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.site-header__cta:hover::before,
-.site-header__cta:focus-visible::before {
-  transform: translateX(650%) skewX(-20deg);
+.site-header__cta:hover .btn__label,
+.site-header__cta:focus-visible .btn__label {
+  color: #000;
 }
 
 /* Panel focus rings sit on espresso, so use the gold accent. */
@@ -1558,7 +1538,7 @@ html.intro-active body {
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: var(--color-gold);
+  background: var(--color-button-gold);
   color: var(--color-ink);
   box-shadow: 0 5px 24px rgba(23, 21, 19, 0.1);
   transition: background-color 400ms cubic-bezier(0.65, 0, 0.35, 1);
@@ -1566,7 +1546,7 @@ html.intro-active body {
 
 .home-hero__badge:hover,
 .home-hero__badge:focus-visible {
-  background: var(--color-gold-hover);
+  background: var(--color-button-gold-hover);
 }
 
 .home-hero__badge:focus-visible {
@@ -1903,7 +1883,7 @@ html.intro-active body {
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background-color: var(--color-gold);
+  background-color: var(--color-button-gold);
   color: var(--color-ink);
   transition: background-color 400ms cubic-bezier(0.65, 0, 0.35, 1);
 }
@@ -1978,7 +1958,7 @@ html.intro-active body {
   height: 40px;
   flex: none;
   border-radius: 50%;
-  background-color: var(--color-gold);
+  background-color: var(--color-button-gold);
   color: var(--color-ink);
   transition: background-color 400ms cubic-bezier(0.65, 0, 0.35, 1);
 }
@@ -2080,7 +2060,7 @@ html.intro-active body {
 
   .home-intro__pill-btn:hover .home-intro__pill-btn-circle,
   .home-intro__pill-btn:focus-visible .home-intro__pill-btn-circle {
-    background-color: var(--color-gold-hover);
+    background-color: var(--color-button-gold-hover);
   }
 
   .home-intro__pill-btn:hover .home-intro__pill-btn-circle svg,
@@ -2528,7 +2508,7 @@ html.intro-active body {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: var(--color-gold);
+  background: var(--color-button-gold);
   color: var(--color-ink);
   border-radius: 4px;
   padding: 0 10px 0 26px;
@@ -2547,7 +2527,7 @@ html.intro-active body {
 }
 
 .newsletter-submit:hover:not(:disabled) {
-  background: var(--color-gold-hover);
+  background: var(--color-button-gold-hover);
 }
 
 .newsletter-submit:disabled {
@@ -4337,8 +4317,8 @@ html.intro-active body {
   }
 
   .journal-card:hover .journal-card__arrow {
-    background: var(--color-gold);
-    border-color: var(--color-gold);
+    background: var(--color-button-gold);
+    border-color: var(--color-button-gold);
     color: var(--color-ink);
   }
 
@@ -4715,8 +4695,8 @@ html.intro-active body {
 
 .chat-chip:hover,
 .chat-chip:focus-visible {
-  background: var(--color-gold);
-  border-color: var(--color-gold);
+  background: var(--color-button-gold);
+  border-color: var(--color-button-gold);
   color: var(--color-ink);
 }
 
@@ -4766,7 +4746,7 @@ html.intro-active body {
   height: 42px;
   flex: none;
   border-radius: 50%;
-  background: var(--color-gold);
+  background: var(--color-button-gold);
   color: var(--color-ink);
   cursor: pointer;
   transition: transform 250ms cubic-bezier(0.16, 1, 0.3, 1), background-color 250ms ease, opacity 250ms ease;
@@ -4779,7 +4759,7 @@ html.intro-active body {
 
 .chat-send:hover:not(:disabled),
 .chat-send:focus-visible:not(:disabled) {
-  background: var(--color-gold-hover);
+  background: var(--color-button-gold-hover);
   transform: translateY(-1px);
 }
 
@@ -4841,7 +4821,7 @@ html.intro-active body {
   gap: 8px;
   height: 44px;
   border-radius: 10px;
-  background: var(--color-gold);
+  background: var(--color-button-gold);
   color: var(--color-ink);
   font-size: 13px;
   font-weight: 600;
@@ -4858,7 +4838,7 @@ html.intro-active body {
 
 .chat-lead__submit:hover,
 .chat-lead__submit:focus-visible {
-  background: var(--color-gold-hover);
+  background: var(--color-button-gold-hover);
   transform: translateY(-1px);
 }
 

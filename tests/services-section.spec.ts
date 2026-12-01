@@ -144,7 +144,7 @@ test.describe("services overview content and layout", () => {
     expect(metrics.alignItems).toBe("baseline");
     expect(metrics.titleColor).toBe("rgb(255, 241, 223)");
     expect(metrics.subColor).toBe("rgba(255, 241, 223, 0.62)");
-    expect(metrics.buttonBg).toBe("rgb(181, 138, 79)");
+    expect(metrics.buttonBg).toBe("rgb(201, 154, 91)");
     // The button hugs the right edge of the container.
     expect(metrics.buttonRightGap).toBeLessThan(5);
     // 56px from the header row down to the cards.
@@ -201,7 +201,7 @@ test.describe("services overview content and layout", () => {
     expect(metrics.nameColor).toBe("rgb(23, 21, 19)");
     // 44px gold circle arrow with a single stroke arrow.
     expect(metrics.arrowSize).toEqual([44, 44]);
-    expect(metrics.arrowBg).toBe("rgb(181, 138, 79)");
+    expect(metrics.arrowBg).toBe("rgb(201, 154, 91)");
     expect(metrics.arrowSvg).toBe(1);
   });
 

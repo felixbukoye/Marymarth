@@ -258,7 +258,7 @@ test.describe("introduction content and layout", () => {
     expect(Number.parseFloat(metrics.pillBtnRadius)).toBeGreaterThanOrEqual(999);
     expect(metrics.pillCircle.width).toBe(40);
     expect(metrics.pillCircle.height).toBe(40);
-    expect(metrics.pillCircleFill).toBe("rgb(181, 138, 79)");
+    expect(metrics.pillCircleFill).toBe("rgb(201, 154, 91)");
 
     // Stat cards: same size, same padding, values on the same baseline.
     expect(metrics.cFill).toBe("rgb(181, 138, 79)");
@@ -314,7 +314,7 @@ test.describe("introduction content and layout", () => {
     // The 72px gold dial is seated at the corner, ink arrow aboard.
     expect(metrics.notchWidth).toBe(72);
     expect(metrics.notchHeight).toBe(72);
-    expect(metrics.discFill).toBe("rgb(181, 138, 79)");
+    expect(metrics.discFill).toBe("rgb(201, 154, 91)");
     expect(metrics.arrowCount).toBe(1);
     expect(metrics.srLabel).toBe(label);
     expect(metrics.href).toBe("/studio/about");

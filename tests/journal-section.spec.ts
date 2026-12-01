@@ -273,7 +273,7 @@ test.describe("journal motion", () => {
     expect(settled.zoom).toBeGreaterThan(1.05);
     expect(settled.zoom).toBeLessThan(1.07);
     expect(settled.underline).toBeGreaterThan(0.97);
-    expect(settled.arrowFill).toBe("rgb(181, 138, 79)");
+    expect(settled.arrowFill).toBe("rgb(201, 154, 91)");
     expect(Math.abs(settled.arrowTurn)).toBeGreaterThan(0.6);
   });
 
