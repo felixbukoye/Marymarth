@@ -392,7 +392,7 @@ export function SiteHeader({ tone = "cream" }: SiteHeaderProps) {
             </nav>
 
             <div className="site-header__action">
-              <ButtonLink href="/contact" variant="dark" withArrow={false} className="site-header__cta">
+              <ButtonLink href="/contact" variant="gold" withArrow={false} className="site-header__cta">
                 Book a Consultation
               </ButtonLink>
             </div>
