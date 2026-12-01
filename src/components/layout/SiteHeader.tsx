@@ -248,7 +248,7 @@ export function SiteHeader({ tone = "cream" }: SiteHeaderProps) {
         closeMobile();
       } else {
         const desktopControl = focused instanceof Element &&
-          focused.closest(".desktop-nav, .mega-panel-wrap, .site-header__action, .site-header__email");
+          focused.closest(".desktop-nav, .mega-panel-wrap, .site-header__action");
         if (desktopControl) mobileToggleRef.current?.focus({ preventScroll: true });
         closeDesktop();
       }
@@ -340,8 +340,6 @@ export function SiteHeader({ tone = "cream" }: SiteHeaderProps) {
           <div className="shell site-header__bar">
             <div className="site-header__identity">
               <Logo />
-              <span className="site-header__divider" aria-hidden="true" />
-              <a href={site.emailHref} className="site-header__email">{site.email}</a>
             </div>
 
             <nav aria-label="Primary navigation" className="desktop-nav">

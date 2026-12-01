@@ -66,7 +66,7 @@ src/
 ## Editing content
 
 - **Studio details** — `src/data/site.ts`. Everything reads Marymarth
-  Interiors, Lagos, with contact details and social links. The studio name
+  Interiors, Abuja, with contact details and social links. The studio name
   and city are referenced from here across the site, so changing them in this
   one file updates the header, intro, footer, copy and metadata.
 - **Projects** — `src/data/projects.ts`. Eight mock projects (name, category,

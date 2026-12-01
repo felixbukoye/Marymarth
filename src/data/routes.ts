@@ -179,7 +179,7 @@ export const routeMeta: RouteMeta[] = [
     eyebrow: "Featured Projects",
     description:
       "Homes, hospitality and workplaces from the last few years — each one photographed in the light it was designed for.",
-    note: "Eight recent projects across Lagos, from Lekki to Ikoyi.",
+    note: "Eight recent projects across Abuja, from Maitama to Asokoro.",
     onward: [
       { label: "Services", href: "/services" },
       { label: "The studio", href: "/studio/about" },

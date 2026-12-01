@@ -574,7 +574,7 @@ html.intro-active body {
   display: flex;
   min-width: 0;
   align-items: center;
-  gap: 15px;
+  gap: 0;
   white-space: nowrap;
 }
 
@@ -589,32 +589,6 @@ html.intro-active body {
   line-height: 1;
   white-space: nowrap;
   transition: color 350ms cubic-bezier(0.65, 0, 0.35, 1);
-}
-
-.site-header__divider {
-  display: none;
-  width: 1px;
-  height: 22px;
-  flex: none;
-  background-color: currentColor;
-  opacity: 0.2;
-}
-
-.site-header__email {
-  display: none;
-  color: var(--color-muted);
-  font-size: 13px;
-  line-height: 1;
-  transition: color 300ms ease;
-}
-
-.site-header__email:hover,
-.site-header__email:focus-visible {
-  color: var(--color-ink);
-}
-
-.site-header[data-tone="dark"]:not([data-scrolled="true"]):not([data-desktop-open="true"]) .site-header__email {
-  color: var(--color-muted-on-dark);
 }
 
 .desktop-nav,
@@ -711,19 +685,6 @@ html.intro-active body {
   background-color: var(--color-espresso);
   border-bottom-color: var(--color-hairline-dark);
   color: var(--color-cream);
-}
-
-.site-header[data-desktop-open="true"] .site-header__email {
-  color: var(--color-muted-on-dark);
-}
-
-.site-header[data-desktop-open="true"] .site-header__email:hover,
-.site-header[data-desktop-open="true"] .site-header__email:focus-visible {
-  color: var(--color-cream);
-}
-
-.site-header[data-desktop-open="true"] .site-header__divider {
-  background-color: var(--color-cream);
 }
 
 /* Keep the CTA legible on the dark bar, mirroring the mobile menu's gold CTA. */
@@ -1320,13 +1281,6 @@ html.intro-active body {
 
 .mobile-menu__cta {
   width: 100%;
-}
-
-@media (min-width: 1100px) {
-  .site-header__divider,
-  .site-header__email {
-    display: block;
-  }
 }
 
 @media (min-width: 1024px) and (max-width: 1279px) {

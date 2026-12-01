@@ -8,20 +8,20 @@ export const site = {
   studioName,
   name: studioName,
   descriptor: "Interior Architecture & Design",
-  city: "Lagos",
+  city: "Abuja",
   country: "Nigeria",
   founded: "2014",
   tagline: "Quiet, considered interiors for the way you actually live.",
   description:
-    "Marymarth Interiors is an interior design studio in Lagos creating calm, enduring homes, hospitality spaces and workplaces.",
-  phone: "+234 812 470 6612",
-  phoneHref: "tel:+2348124706612",
+    "Marymarth Interiors is an interior design studio in Abuja creating calm, enduring homes, hospitality spaces and workplaces.",
+  phone: "+234 703 318 8519",
+  phoneHref: "tel:+2347033188519",
   email: "hello@marymarthinteriors.com",
   emailHref: "mailto:hello@marymarthinteriors.com",
   address: {
-    line1: "24 Cooper Road, Ikoyi",
-    line2: "Lagos 101233",
-    line3: "Nigeria",
+    line1: "suite 111 at ruby center,",
+    line2: "plot 762 aminu kano crescent wuse 11,",
+    line3: "abuja, nigeria, 900012",
   },
   hours: "Studio visits by appointment, Monday to Friday",
   stats: [
@@ -35,7 +35,7 @@ export const site = {
   },
   seo: {
     titleTemplate: `%s — ${studioName}`,
-    defaultTitle: `${studioName} — Interior Architecture & Design, Lagos`,
+    defaultTitle: `${studioName} — Interior Architecture & Design, Abuja`,
   },
 } as const;
 
