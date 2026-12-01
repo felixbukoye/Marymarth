@@ -7,8 +7,8 @@ const quotes = [
   "Professional, creative and completely stress-free. The final result exceeded every expectation.",
 ];
 const people = [
-  { name: "Dr. Elise Moreau", role: "Founder & Principal Architect, Atelier Nord — Montreal, QC" },
-  { name: "Sarah Whitfield", role: "Managing Director & CEO, Meridian & Co. — Toronto, ON" },
+  { name: "Dr. Adaeze Okonkwo", role: "Founder & Principal Architect, Onyz Studios" },
+  { name: "Babatunde Almaroof", role: "Managing Director & CEO, Meridian & Co." },
 ];
 
 const browserErrors = new WeakMap<Page, string[]>();
