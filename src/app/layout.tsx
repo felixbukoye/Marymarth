@@ -4,7 +4,7 @@ import { site } from "@/data/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://edeninteriors.com"),
+  metadataBase: new URL("https://marymarthinteriors.com"),
   title: {
     default: site.seo.defaultTitle,
     template: site.seo.titleTemplate,
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: site.seo.defaultTitle,
     description: site.description,
     siteName: site.studioName,
-    locale: "en_GB",
+    locale: "en_NG",
   },
   twitter: { card: "summary_large_image" },
 };

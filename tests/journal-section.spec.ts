@@ -18,7 +18,7 @@ const posts = [
     category: "Guides",
   },
 ];
-const studio = "Eden Interiors";
+const studio = "Marymarth Interiors";
 
 const browserErrors = new WeakMap<Page, string[]>();
 test.beforeEach(async ({ page }) => {

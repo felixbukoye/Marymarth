@@ -6,19 +6,19 @@ const viewAll = "View All Projects";
 
 const cards = [
   {
-    name: "Westmount Courtyard House",
-    meta: "Residential, Montreal",
-    description: "A warm, minimal family home built around natural light and texture.",
+    name: "Lekki Residence",
+    meta: "Residential, Lagos",
+    description: "A Lagos family home layered with burnt velvet, bronze and warm evening light.",
   },
   {
-    name: "Mile End Kitchen",
-    meta: "Hospitality, Montreal",
-    description: "A contemporary café where stone, timber and soft lighting set the mood.",
+    name: "Olosa Street Kitchen",
+    meta: "Hospitality, Lagos",
+    description: "A Victoria Island restaurant shaped around travertine, oak and morning sun.",
   },
   {
-    name: "Saint-Laurent Studio",
-    meta: "Commercial, Montreal",
-    description: "A workspace designed for focus, collaboration and brand presence.",
+    name: "Adeola Odeku Studio",
+    meta: "Commercial, Lagos",
+    description: "A Victoria Island workspace planned for focus, hospitality and new ideas.",
   },
 ];
 

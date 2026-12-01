@@ -19,7 +19,8 @@ npm run dev      # http://localhost:3000
 npm run build
 npm run typecheck
 npm run lint
-n# Browser regression tests (install Chromium once)
+
+# Browser regression tests (install Chromium once)
 npx playwright install chromium
 npm run test:e2e
 ```
@@ -64,8 +65,8 @@ src/
 
 ## Editing content
 
-- **Studio details** — `src/data/site.ts`. Everything reads Eden Interiors,
-  Lagos, with a mock phone number, address and social links. The studio name
+- **Studio details** — `src/data/site.ts`. Everything reads Marymarth
+  Interiors, Lagos, with contact details and social links. The studio name
   and city are referenced from here across the site, so changing them in this
   one file updates the header, intro, footer, copy and metadata.
 - **Projects** — `src/data/projects.ts`. Eight mock projects (name, category,

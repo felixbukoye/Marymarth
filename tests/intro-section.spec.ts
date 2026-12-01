@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 
-const eyebrow = "Welcome to Eden Interiors";
+const eyebrow = "Welcome to Marymarth Interiors";
 const headline = "Design with intention. Live with ease.";
 const line1 = "Design with intention.";
 const line2 = "Live with ease.";

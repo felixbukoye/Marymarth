@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 
 const eyebrow = "Our approach";
-const headline = "Why clients choose Eden Interiors";
+const headline = "Why clients choose Marymarth Interiors";
 
 const cards = [
   {

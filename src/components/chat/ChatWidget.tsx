@@ -17,7 +17,7 @@ type Intent = {
   link?: { label: string; href: string };
 };
 
-const EMAIL = "hello@edeninteriors.com";
+const EMAIL = "hello@marymarthinteriors.com";
 
 const INTENTS: Intent[] = [
   {
@@ -41,12 +41,12 @@ const INTENTS: Intent[] = [
   },
   {
     keywords: ["visit", "showroom", "location", "address", "office", "where"],
-    answer: `410 Rue de la Commune, Montreal QC. Studio visits are by appointment, Monday to Friday.`,
+    answer: `24 Cooper Road, Ikoyi, Lagos, Nigeria. Studio visits are by appointment, Monday to Friday.`,
     link: { label: "Contact the studio", href: "/contact" },
   },
   {
     keywords: ["project", "portfolio", "work", "example", "case stud"],
-    answer: "Homes, hospitality and workplaces across Canada — each photographed in the light it was designed for.",
+    answer: "Homes, hospitality and workplaces across Lagos — each photographed in the light it was designed for.",
     link: { label: "Featured projects", href: "/projects" },
   },
   {
@@ -62,7 +62,7 @@ const CHIPS = ["Services", "Process", "Visit us", "Talk to a human"] as const;
 const INITIAL_MESSAGE: ChatMessage = {
   id: 0,
   role: "bot",
-  text: "Hi — I’m Eden Assist. Ask me anything, or tap a topic below.",
+  text: "Hi — I’m Marymarth Assist. Ask me anything, or tap a topic below.",
 };
 
 function replyFor(input: string): Intent | undefined {
@@ -220,15 +220,15 @@ export function ChatWidget() {
         id={panelId}
         className="chat-panel"
         role="dialog"
-        aria-label="Chat with Eden Interiors"
+        aria-label="Chat with Marymarth Interiors"
         data-open={open ? "true" : "false"}
         aria-hidden={!open}
         inert={!open}
       >
         <div className="chat-panel__header">
-          <span className="chat-panel__mark" aria-hidden="true">E</span>
+          <span className="chat-panel__mark" aria-hidden="true">M</span>
           <div className="chat-panel__titles">
-            <span className="chat-panel__name">Eden Assist</span>
+            <span className="chat-panel__name">Marymarth Assist</span>
             <span className="chat-panel__status">
               <span className="chat-panel__status-dot" aria-hidden="true" />
               Ask us anything

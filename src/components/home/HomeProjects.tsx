@@ -19,19 +19,19 @@ const ALL_PROJECTS_HREF = "/projects";
  */
 const featuredStories = [
   {
-    slug: "westmount-courtyard-house",
+    slug: "lekki-residence",
     category: "Residential",
-    description: "A warm, minimal family home built around natural light and texture.",
+    description: "A Lagos family home layered with burnt velvet, bronze and warm evening light.",
   },
   {
-    slug: "mile-end-kitchen",
+    slug: "olosa-street-kitchen",
     category: "Hospitality",
-    description: "A contemporary café where stone, timber and soft lighting set the mood.",
+    description: "A Victoria Island restaurant shaped around travertine, oak and morning sun.",
   },
   {
-    slug: "saint-laurent-studio",
+    slug: "adeola-odeku-studio",
     category: "Commercial",
-    description: "A workspace designed for focus, collaboration and brand presence.",
+    description: "A Victoria Island workspace planned for focus, hospitality and new ideas.",
   },
 ];
 

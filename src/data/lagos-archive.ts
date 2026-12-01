@@ -1,24 +1,18 @@
 /**
- * ARCHIVED: the studio's previous Lagos identity.
- *
- * Eden Interiors moved from Lagos, Nigeria to Montreal, Canada. The active
- * data files (`site.ts`, `projects.ts`, `testimonials.ts`) now carry the
- * Montreal identity. To switch back to Lagos, copy the archived values below
- * back into those files — this file is intentionally not imported anywhere
- * in the site so it cannot leak onto the live pages by accident.
- *
- * Archived 2026-11-30.
+ * Reference snapshot of the studio's earlier Lagos content. The active
+ * identity and project catalogue now live in `site.ts`, `projects.ts`, and
+ * `testimonials.ts`; this file remains only as a historical reference.
  */
 
 import { images } from "@/data/images";
 import type { SiteImage } from "@/data/images";
 
-/** The Lagos studio contact details as they appeared before the move. */
+/** The Lagos studio contact details as recorded in the earlier Lagos site. */
 export const lagosSite = {
   city: "Lagos",
   country: "Nigeria",
   description:
-    "Eden Interiors is an interior design studio in Lagos creating calm, enduring homes, hospitality spaces and workplaces.",
+    "Marymarth Interiors is an interior design studio in Lagos creating calm, enduring homes, hospitality spaces and workplaces.",
   phone: "+234 812 470 6612",
   phoneHref: "tel:+2348124706612",
   address: {
@@ -26,7 +20,7 @@ export const lagosSite = {
     line2: "Lagos 101233",
     line3: "Nigeria",
   },
-  seoDefaultTitle: "Eden Interiors — Interior Architecture & Design, Lagos",
+  seoDefaultTitle: "Marymarth Interiors — Interior Architecture & Design, Lagos",
 } as const;
 
 /** The Lagos project library as it appeared before the move. */
@@ -68,7 +62,7 @@ export const lagosProjects: LagosProject[] = [
     slug: "bourdillon-penthouse",
     name: "Bourdillon Penthouse",
     type: "Apartments",
-    location: "Bourdillon Road, Ikoyi",
+    location: "Bourdillon Road, Ikoyi, Lagos",
     year: "2025",
     summary: "An evening penthouse in obsidian and brass.",
     description:
@@ -132,7 +126,7 @@ export const lagosProjects: LagosProject[] = [
   },
 ];
 
-/** The Lagos testimonials as they appeared before the move. */
+/** The Lagos testimonials as recorded in the earlier Lagos site. */
 export type LagosTestimonial = {
   quote: string;
   name: string;

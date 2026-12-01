@@ -2,26 +2,26 @@
  * The studio's identity, contact details and editorial content.
  * Edit this file to change any detail shown across the site.
  */
-export const studioName = "Eden Interiors";
+export const studioName = "Marymarth Interiors";
 
 export const site = {
   studioName,
   name: studioName,
   descriptor: "Interior Architecture & Design",
-  city: "Montreal",
-  country: "Canada",
+  city: "Lagos",
+  country: "Nigeria",
   founded: "2014",
   tagline: "Quiet, considered interiors for the way you actually live.",
   description:
-    "Eden Interiors is an interior design studio in Montreal creating calm, enduring homes, hospitality spaces and workplaces.",
-  phone: "+1 514 555 0198",
-  phoneHref: "tel:+15145550198",
-  email: "hello@edeninteriors.com",
-  emailHref: "mailto:hello@edeninteriors.com",
+    "Marymarth Interiors is an interior design studio in Lagos creating calm, enduring homes, hospitality spaces and workplaces.",
+  phone: "+234 812 470 6612",
+  phoneHref: "tel:+2348124706612",
+  email: "hello@marymarthinteriors.com",
+  emailHref: "mailto:hello@marymarthinteriors.com",
   address: {
-    line1: "410 Rue de la Commune",
-    line2: "Montreal QC H2Y 3T9",
-    line3: "Canada",
+    line1: "24 Cooper Road, Ikoyi",
+    line2: "Lagos 101233",
+    line3: "Nigeria",
   },
   hours: "Studio visits by appointment, Monday to Friday",
   stats: [
@@ -29,13 +29,13 @@ export const site = {
     { value: 20, label: "years of experience" },
   ],
   social: {
-    instagram: "https://www.instagram.com/edeninteriors",
-    pinterest: "https://www.pinterest.com/edeninteriors",
-    linkedin: "https://www.linkedin.com/company/edeninteriors",
+    instagram: "https://www.instagram.com/marymarthinteriors",
+    pinterest: "https://www.pinterest.com/marymarthinteriors",
+    linkedin: "https://www.linkedin.com/company/marymarthinteriors",
   },
   seo: {
     titleTemplate: `%s — ${studioName}`,
-    defaultTitle: `${studioName} — Interior Architecture & Design, Montreal`,
+    defaultTitle: `${studioName} — Interior Architecture & Design, Lagos`,
   },
 } as const;
 
@@ -56,7 +56,7 @@ export const footer = {
     termsHref: "/terms",
   },
   hours: "Monday to Friday, 9am to 6pm",
-  contactEmail: "hello@edeninteriors.com",
+  contactEmail: "hello@marymarthinteriors.com",
 } as const;
 
 export type Site = typeof site;
