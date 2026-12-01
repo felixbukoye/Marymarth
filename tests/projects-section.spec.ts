@@ -126,7 +126,7 @@ test.describe("featured projects content and layout", () => {
     expect(metrics.alignItems).toBe("baseline");
     expect(metrics.titleColor).toBe("rgb(23, 21, 19)");
     expect(metrics.subColor).toBe("rgb(107, 97, 87)");
-    expect(metrics.buttonBg).toBe("rgb(181, 138, 79)");
+    expect(metrics.buttonBg).toBe("rgb(201, 154, 91)");
     expect(metrics.buttonRightGap).toBeCloseTo(0, 0);
     expect(metrics.headToCards).toBeCloseTo(56, 0);
   });

@@ -69,8 +69,13 @@ test.describe("server rendering and hydration", () => {
     await page.goto("/");
     await waitForHeader(page);
     const headerCta = page.locator(".site-header__cta");
-    await expect(headerCta).toHaveCSS("background-image", /linear-gradient/);
-    await expect(headerCta).toHaveCSS("color", "rgb(0, 0, 0)");
+    await expect(headerCta).toHaveCSS("background-image", "none");
+    await expect(headerCta).toHaveCSS("background-color", "rgb(0, 0, 0)");
+    await expect(headerCta).toHaveCSS("color", "rgb(255, 255, 255)");
+    await expect(headerCta.locator(".btn__label")).toHaveCSS("color", "rgb(255, 255, 255)");
+    await headerCta.hover();
+    await expect(headerCta.locator(".btn__fill")).toHaveCSS("background-color", "rgb(201, 154, 91)");
+    await expect(headerCta.locator(".btn__label")).toHaveCSS("color", "rgb(0, 0, 0)");
     const panel = page.locator("#mega-menu-services");
     await page.getByRole("button", { name: "Services", exact: true }).click();
     await expect(panel).toBeVisible();
